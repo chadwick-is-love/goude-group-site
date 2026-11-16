@@ -1,0 +1,1169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MS9CVFY5YT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-MS9CVFY5YT');
+</script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>The Briefing, No. 017: Goude Group Weekly Intelligence</title>
+<meta name="description" content="This week's news: Half of small business workers use AI to draft, not automate; hidden text in an email can hijack an AI agent; Copilot agents now bill by use; the FTC went after an AI income pitch; and Claude's small business plugin writes your Monday brief." />
+<link rel="icon" type="image/png" href="/favicon.png" />
+<link rel="apple-touch-icon" href="/favicon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://goudegroup.com/briefing/archive/no-017/" />
+<meta property="og:title" content="The Briefing, No. 017: Goude Group Weekly Intelligence" />
+<meta property="og:description" content="This week's news: Half of small business workers use AI to draft, not automate; hidden text in an email can hijack an AI agent; Copilot agents now bill by use; the FTC went after an AI income pitch; and Claude's small business plugin writes your Monday brief." />
+<meta property="og:image" content="https://goudegroup.com/briefing/og/no-017.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --mint:#d8f7c9;
+  --mint-deep:#c7efb2;
+  --mint-line:#a9dd90;
+  --navy:#06162b;          /* dark dark blue: the one writing color */
+  --navy-soft:rgba(6,22,43,.62);
+  --navy-hair:rgba(6,22,43,.20);
+  --navy-faint:rgba(6,22,43,.10);
+  --cream:#fbf8f1;         /* used only inside the dark console, for input legibility */
+  --nm-dark:rgba(131,175,110,.34);   /* neumorphic shadow: deeper mint, bottom-right */
+  --nm-light:rgba(244,255,233,.6);   /* neumorphic highlight: near-white mint, top-left */
+  --display:'Playfair Display',Georgia,serif;
+  --system:'Inter',ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  --maxw:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--system);
+  background:var(--mint);
+  color:var(--navy);
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+input,textarea,select{font-family:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.0;letter-spacing:-.02em}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 6vw}
+.kicker{
+  font-family:var(--system);font-size:11.5px;font-weight:700;
+  letter-spacing:.24em;text-transform:uppercase;
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+}
+.label{font-family:var(--system);font-size:10.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+
+/* ---------- NAV ---------- */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:60;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:22px 6vw;background:transparent;border-bottom:1px solid transparent;
+  transition:background .4s ease,border-color .4s ease,padding .3s ease;
+}
+nav.scrolled{background:rgba(216,247,201,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--navy-faint);padding-top:15px;padding-bottom:15px}
+.brand{display:inline-flex;align-items:center}
+.brand img{height:34px;width:auto;display:block}
+.nav-tag{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+.nav-right{display:flex;align-items:center;gap:24px}
+.nav-arch{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;border-bottom:1px solid var(--navy-hair);padding-bottom:2px;transition:border-color .2s ease}
+.nav-arch:hover{border-color:var(--navy)}
+
+/* ---------- MASTHEAD ---------- */
+header.masthead{
+  min-height:90vh;display:flex;flex-direction:column;justify-content:flex-end;
+  padding:150px 6vw 66px;position:relative;
+}
+.masthead-inner{max-width:var(--maxw);margin:0 auto;width:100%}
+.masthead .kicker{margin-bottom:30px}
+.masthead h1{font-size:clamp(66px,12.5vw,196px);letter-spacing:-.045em;line-height:.86}
+.masthead h1 .kern-fi{letter-spacing:-.135em}
+.mast-row{
+  display:flex;justify-content:space-between;align-items:flex-end;gap:44px;
+  margin-top:clamp(38px,5.5vh,64px);flex-wrap:wrap;
+}
+.mast-meta{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;line-height:2.2;text-align:right}
+.standfirst{max-width:452px}
+.standfirst p{font-size:clamp(16px,1.2vw,18.5px);line-height:1.6;font-weight:400}
+.standfirst p + p{margin-top:13px}
+.mast-promise{margin-top:32px;padding-top:19px;border-top:1px solid var(--navy)}
+.mast-promise p{font-size:15.5px;line-height:1.6;color:var(--navy);max-width:76ch}
+.mast-promise p b{font-weight:700}
+@media(max-width:620px){.mast-promise{margin-top:26px}.mast-promise p{font-size:14.5px}}
+.mast-rule{height:1.5px;background:var(--navy);margin-top:22px;opacity:.9}
+
+/* ---------- READING KEY ---------- */
+.readkey{padding:30px 6vw 0}
+.readkey-inner{
+  max-width:var(--maxw);margin:0 auto;display:flex;gap:38px;flex-wrap:wrap;
+  font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+}
+.readkey-inner span b{font-weight:700}
+.readkey-inner span{opacity:.5}
+.readkey-inner span b{opacity:1;display:inline}
+
+/* ---------- CONTENTS ---------- */
+.contents{padding:70px 6vw 96px}
+.contents-inner{max-width:var(--maxw);margin:0 auto}
+.contents .label{margin-bottom:26px;display:block}
+.toc{display:block;border-top:1.5px solid var(--navy)}
+.toc a{
+  display:flex;align-items:baseline;gap:28px;
+  padding:20px 6px;border-bottom:1px solid var(--navy-hair);
+  transition:background .2s ease,padding-left .2s ease;
+}
+.toc a:hover{background:var(--mint-deep);padding-left:14px}
+.toc .n{font-family:var(--system);font-size:12px;font-weight:700;letter-spacing:.12em;min-width:32px}
+.toc .t{font-family:var(--display);font-size:clamp(20px,2.3vw,29px);letter-spacing:-.018em;line-height:1.12}
+.toc .go{margin-left:auto;font-size:10.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;white-space:nowrap;opacity:.6}
+.toc .tk{margin-left:18px;font-family:var(--system);font-size:9.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;
+  border:1px solid var(--navy-hair);border-radius:999px;padding:4px 9px;opacity:.62}
+.toc a:hover .tk{opacity:1;background:var(--navy);color:var(--mint);border-color:var(--navy)}
+.passnote{font-size:13.5px;line-height:1.55;color:var(--navy-soft);margin:26px 0 16px;max-width:80ch}
+.passnote b{color:var(--navy);font-weight:700}
+.passrow{display:flex;gap:12px;align-items:stretch;flex-wrap:wrap}
+.arch-link{display:inline-flex;align-items:center;gap:10px;font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  padding:15px 22px;border:1.5px solid var(--navy);border-radius:2px;transition:background .25s ease,color .25s ease}
+.arch-link:hover{background:var(--navy);color:var(--mint)}
+.remind{margin-top:26px;border-top:1px solid var(--navy-faint);padding-top:22px;
+  display:flex;gap:26px;align-items:center;flex-wrap:wrap}
+.remind p{font-size:13.5px;line-height:1.55;color:var(--navy-soft);max-width:46ch;margin:0;flex:1 1 300px}
+.remind p b{color:var(--navy);font-weight:700}
+.signup.inline{margin-top:0;flex:1 1 330px;max-width:420px}
+.signup.inline input{padding:12px 14px;font-size:14px}
+.signup.inline button{padding:12px 20px;font-size:11px}
+.signup-done{font-size:14px;line-height:1.55;color:var(--navy)}
+
+/* ---------- TOPIC ---------- */
+.topic{padding:92px 6vw 34px}
+.topic-inner{max-width:var(--maxw);margin:0 auto;border-top:2px solid var(--navy);padding-top:30px}
+.topic .kicker .rt{margin-left:auto;letter-spacing:.16em;font-weight:700;opacity:.55}
+.topic h2{font-size:clamp(35px,4.9vw,66px);max-width:19ch;margin-top:26px;letter-spacing:-.028em}
+
+/* the brief: three sharp reads */
+.brief{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(26px,3.2vw,50px);
+  margin-top:clamp(34px,4.4vh,52px);
+}
+.brief > div{border-top:1.5px solid var(--navy);padding-top:16px}
+.brief .label{display:block;margin-bottom:12px;opacity:.55}
+.brief p{font-size:15.5px;line-height:1.58;font-weight:400}
+
+/* actions row: go deeper + send */
+.actions{margin-top:38px;display:flex;align-items:stretch;gap:12px;flex-wrap:wrap}
+.deep-toggle{
+  display:inline-flex;align-items:center;gap:13px;
+  font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  padding:15px 26px;border:1.5px solid var(--navy);border-radius:2px;
+  transition:background .25s ease,color .25s ease;
+}
+.deep-toggle:hover{background:var(--navy);color:var(--mint)}
+.deep-toggle .arrow{transition:transform .3s ease;font-size:14px;line-height:1}
+.topic.open .deep-toggle .arrow{transform:rotate(45deg)}
+.share{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  padding:15px 22px;border:1.5px solid var(--navy);border-radius:2px;
+  transition:background .25s ease,color .25s ease;
+}
+.share:hover{background:var(--navy);color:var(--mint)}
+.share svg{width:14px;height:14px;display:block;flex:none}
+
+.deep{display:none;margin-top:44px}
+.topic.open .deep{display:block;animation:deepIn .45s ease both}
+@keyframes deepIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+.deep-grid{
+  display:grid;grid-template-columns:minmax(0,1.55fr) minmax(320px,1fr);
+  gap:clamp(34px,4.4vw,72px);align-items:start;
+}
+.deep-main h3{font-family:var(--display);font-weight:500;font-size:clamp(21px,2.1vw,27px);letter-spacing:-.02em;margin:38px 0 13px}
+.deep-main h3:first-child{margin-top:0}
+.deep-main p{font-size:16px;line-height:1.66;max-width:60ch}
+.deep-main p + p{margin-top:13px}
+.deep-main ol{margin:16px 0 0 0;list-style:none;counter-reset:play}
+.deep-main ol li{counter-increment:play;position:relative;padding:13px 0 13px 44px;border-top:1px solid var(--navy-hair);font-size:15.5px;line-height:1.55;max-width:62ch}
+.deep-main ol li:first-child{border-top:0}
+.deep-main ol li::before{content:counter(play,decimal-leading-zero);position:absolute;left:0;top:14px;font-family:var(--system);font-size:11px;font-weight:700;letter-spacing:.06em;opacity:.5}
+.tape{border-top:1.5px solid var(--navy);margin-top:8px}
+.tape-row{display:grid;grid-template-columns:82px 1fr;gap:18px;padding:12px 2px;border-bottom:1px solid var(--navy-faint);font-size:14.5px;line-height:1.5}
+.tape-row .d{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding-top:2px}
+.sources{margin-top:30px;border-top:1px solid var(--navy-hair);padding-top:14px}
+.sources .label{display:block;margin-bottom:9px;opacity:.55}
+.sources p{font-size:12px;line-height:1.8;max-width:none}
+.sources a{border-bottom:1px solid var(--navy-hair);transition:border-color .2s ease}
+.sources a:hover{border-color:var(--navy)}
+
+.deep-aside{position:sticky;top:104px}
+.pull{border-left:2.5px solid var(--navy);padding:2px 0 2px 20px;margin-bottom:30px}
+.pull p{font-family:var(--display);font-size:clamp(19px,1.85vw,23px);line-height:1.28;letter-spacing:-.012em}
+
+/* ---------- THE FREE TOOL (tone-on-tone, neumorphic) ---------- */
+.tool{background:var(--mint);color:var(--navy);border-radius:18px;padding:28px 26px 26px;
+  box-shadow:inset 3px 3px 7px var(--nm-dark), inset -3px -3px 7px var(--nm-light)}
+.tool .tlabel{font-size:10px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--navy);opacity:.5;display:block;margin-bottom:11px}
+.tool .tname{display:block;font-family:var(--display);font-size:23px;letter-spacing:-.015em;line-height:1.1;color:var(--navy)}
+.tool .tsub{display:block;font-size:12.5px;line-height:1.5;color:var(--navy-soft);margin-top:9px}
+.tool .tfree{display:block;margin-top:11px;padding-top:10px;border-top:1px solid var(--navy-faint);
+  font-family:var(--system);font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--navy-soft)}
+.tool .fieldset{margin-top:20px;display:flex;flex-direction:column;gap:14px}
+.tool label.fl{font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);opacity:.6;display:block;margin-bottom:7px}
+.tool input,.tool textarea,.tool select{
+  width:100%;background:var(--mint);border:none;border-radius:11px;
+  color:var(--navy);font-size:14px;padding:12px 13px;
+  box-shadow:inset 2px 2px 4px var(--nm-dark), inset -2px -2px 4px var(--nm-light);
+  transition:box-shadow .2s ease;
+}
+.tool textarea{resize:vertical;min-height:52px;line-height:1.45}
+.tool input:focus,.tool textarea:focus,.tool select:focus{outline:none;box-shadow:inset 3px 3px 6px var(--nm-dark), inset -3px -3px 6px var(--nm-light)}
+.tool input::placeholder,.tool textarea::placeholder{color:var(--navy-soft);opacity:.55}
+.tool select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%2306162b' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center;padding-right:32px}
+.tool .row2{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.tool .tbtn{
+  width:100%;margin-top:18px;background:var(--mint);color:var(--navy);border-radius:11px;padding:14px;
+  font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  box-shadow:2px 2px 5px var(--nm-dark), -2px -2px 5px var(--nm-light);
+  transition:box-shadow .18s ease;
+}
+.tool .tbtn:hover{box-shadow:3px 3px 6px var(--nm-dark), -3px -3px 6px var(--nm-light)}
+.tool .tbtn:active{box-shadow:inset 2px 2px 5px var(--nm-dark), inset -2px -2px 5px var(--nm-light)}
+.tool .tbtn.ghost{margin-top:10px;box-shadow:inset 2px 2px 4px var(--nm-dark), inset -2px -2px 4px var(--nm-light)}
+.tool .tbtn.ghost:hover{box-shadow:inset 2px 2px 5px var(--nm-dark), inset -2px -2px 5px var(--nm-light)}
+/* live readout */
+.tool .readout{margin-top:22px;padding-top:20px;border-top:1px solid var(--navy-faint)}
+.tool .readout .big{font-family:var(--display);font-size:clamp(30px,3.4vw,44px);line-height:1;letter-spacing:-.02em;color:var(--navy)}
+.tool .readout .cap{font-size:12.5px;line-height:1.5;color:var(--navy-soft);margin-top:10px}
+.tool .readout .cap b{color:var(--navy);font-weight:700}
+.tool .out{margin-top:18px;background:var(--mint);border:none;border-radius:11px;padding:16px;font-size:12.5px;line-height:1.55;white-space:pre-wrap;color:var(--navy);max-height:230px;overflow:auto;display:none;
+  box-shadow:inset 2px 2px 4px var(--nm-dark), inset -2px -2px 4px var(--nm-light)}
+.tool .out.show{display:block}
+.tool .emailcap{margin-top:18px;padding-top:16px;border-top:1px solid var(--navy-faint);display:none}
+.tool .emailcap.show{display:block}
+.tool .emailcap .er{display:grid;grid-template-columns:1fr auto;gap:8px}
+.tool .emailcap .er button{background:var(--mint);color:var(--navy);border-radius:11px;padding:0 16px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;
+  box-shadow:2px 2px 5px var(--nm-dark), -2px -2px 5px var(--nm-light);transition:box-shadow .18s ease}
+.tool .emailcap .er button:active{box-shadow:inset 2px 2px 5px var(--nm-dark), inset -2px -2px 5px var(--nm-light)}
+.tool .microcopy{font-size:10.5px;line-height:1.45;color:var(--navy-soft);opacity:.8;margin-top:9px}
+.tool .done{font-size:12.5px;color:var(--navy);font-weight:600;margin-top:10px;display:none}
+.tool .done.show{display:block}
+
+/* ---------- CLOSE ---------- */
+.close-field{padding:118px 6vw 100px}
+.close-inner{max-width:var(--maxw);margin:0 auto;border-top:2px solid var(--navy);padding-top:34px;
+  display:grid;grid-template-columns:minmax(0,1.3fr) minmax(300px,440px);gap:clamp(44px,6vw,116px);align-items:end}
+.close-inner .label{opacity:.55;display:block;margin-bottom:14px}
+.close-inner h2{font-size:clamp(37px,5.2vw,72px);max-width:15ch;letter-spacing:-.03em}
+.close-copy p{font-size:16.5px;line-height:1.6}
+.signup{margin-top:28px;display:flex;gap:10px;width:100%;max-width:440px}
+.signup input{
+  flex:1;font-size:14.5px;padding:14px 15px;border-radius:3px;
+  background:transparent;border:1.5px solid var(--navy);color:var(--navy);
+}
+.signup input::placeholder{color:var(--navy-soft)}
+.signup button{
+  background:var(--navy);color:var(--mint);padding:14px 22px;border-radius:3px;
+  font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;transition:background .2s ease;
+}
+.signup button:hover{background:#0a2340}
+.pass-it{max-width:var(--maxw);margin:44px auto 0;border-top:1px solid var(--navy-hair);padding-top:24px}
+.pass-it .label{opacity:.5;display:block;margin-bottom:12px}
+.pass-it p{font-size:13.5px;line-height:1.6;color:var(--navy-soft);max-width:74ch;margin-bottom:18px}
+.partner{max-width:var(--maxw);margin:0 auto;padding:0 0 4px}
+.partner-note{border-top:1px solid var(--navy-hair);margin-top:44px;padding-top:20px;
+  display:flex;gap:26px;align-items:baseline;flex-wrap:wrap;font-size:13.5px;line-height:1.6;color:var(--navy-soft)}
+.partner-note .label{opacity:.5;white-space:nowrap}
+.partner-note p{max-width:70ch}
+.partner-note a{font-weight:700;color:var(--navy);border-bottom:1px solid var(--navy-hair)}
+.partner-note a:hover{border-bottom-color:var(--navy)}
+
+/* ---------- FOOTER ---------- */
+footer{background:var(--navy);color:var(--mint);padding:58px 6vw 46px}
+.foot-grid{max-width:var(--maxw);margin:0 auto;display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.foot-grid .brand img{height:50px;filter:invert(1) brightness(1.15)}
+.foot-meta{font-size:13px;letter-spacing:.02em;line-height:1.85;text-align:right;color:rgba(216,247,201,.9)}
+.foot-meta a{border-bottom:1px solid rgba(216,247,201,.32)}
+
+/* ---------- RESPONSIVE ---------- */
+@media(max-width:960px){
+  .brief{grid-template-columns:1fr;gap:26px}
+  .deep-grid{grid-template-columns:1fr}
+  .deep-aside{position:static;margin-top:36px}
+  .close-inner{grid-template-columns:1fr}
+}
+@media(max-width:620px){
+  nav{padding:16px 5vw}
+  nav.scrolled{padding-top:12px;padding-bottom:12px}
+  .nav-right{gap:14px}
+  .nav-tag{display:none}
+  header.masthead{min-height:74vh;padding-top:112px}
+  .toc .go{display:none}
+  .brief p{font-size:16px}
+  .deep-main p{font-size:16.5px}
+  .foot-meta{font-size:14px;text-align:left}
+  .tool .row2{grid-template-columns:1fr}
+  .actions{flex-direction:column;align-items:stretch}
+  .actions .deep-toggle,.actions .share{width:100%;justify-content:center}
+  .passrow{flex-direction:column;align-items:stretch}
+  .passrow .share,.passrow .arch-link{width:100%;justify-content:center}
+  .signup{flex-wrap:wrap}
+  .signup input{flex:1 1 100%}
+  .signup button{width:100%}
+}
+
+/* ---------- THE FREE TOOL, AS A DRAWER ---------- */
+/* the same silhouette as Go deeper and Send this one, filled rather than
+   outlined, because it is the one thing on the page we want pressed */
+.tool-open{
+  display:inline-flex;align-items:center;gap:11px;
+  font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  padding:15px 22px;border:1.5px solid var(--navy);border-radius:2px;
+  background:var(--navy);color:var(--mint);
+  transition:background .25s ease,color .25s ease;
+}
+.tool-open:hover{background:transparent;color:var(--navy)}
+.tool-open .tk{white-space:nowrap}
+.tool-open .tnm{font-weight:400;letter-spacing:.1em;opacity:.72;white-space:nowrap}
+.tool-open .tar{font-size:14px;line-height:1;transition:transform .25s ease}
+.tool-open:hover .tar{transform:translateX(4px)}
+@media(max-width:620px){.tool-open .tnm{display:none}}
+
+.scrim{
+  position:fixed;inset:0;z-index:80;background:rgba(6,22,43,.20);
+  opacity:0;transition:opacity .32s ease;
+}
+.scrim.on{opacity:1}
+.drawer{
+  position:fixed;top:0;right:0;bottom:0;z-index:90;
+  width:min(94vw,468px);
+  background:var(--mint-deep);
+  border-left:2.5px solid var(--navy);
+  box-shadow:-26px 0 60px rgba(6,22,43,.26);
+  transform:translateX(102%);
+  /* hidden outright when closed, or the shadow paints a band down the page
+     edge and the inputs stay in the tab order */
+  visibility:hidden;
+  transition:transform .38s cubic-bezier(.22,.71,.24,1), visibility 0s linear .38s;
+  display:flex;flex-direction:column;
+  overscroll-behavior:contain;
+}
+.drawer.on{
+  transform:translateX(0);visibility:visible;
+  transition:transform .38s cubic-bezier(.22,.71,.24,1), visibility 0s;
+}
+.drawer-head{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:20px 24px 14px;border-bottom:1px solid var(--navy-hair);flex:none;
+}
+.drawer-head .dh-k{font-size:10px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;opacity:.55}
+.drawer-x{font-size:26px;line-height:1;padding:0 4px;opacity:.55;transition:opacity .2s ease}
+.drawer-x:hover{opacity:1}
+.drawer-body{padding:22px 24px 40px;overflow-y:auto;flex:1 1 auto}
+.drawer-body .tool{box-shadow:none;background:transparent;padding:0;border-radius:0}
+@media(max-width:620px){
+  .drawer{width:100vw;border-left:0;box-shadow:none}
+  .tool-open{width:100%}
+}
+@media(prefers-reduced-motion:reduce){
+  .drawer{transition:transform 0s, visibility 0s}
+  .scrim{transition:none}
+  .tool-open:hover{transform:none}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <a href="/" class="brand" aria-label="GOUDE group home"><img src="/goude-logo.png" alt="GOUDE group" /></a>
+  <div class="nav-right"><a class="nav-arch" href="/briefing/archive/">Archive</a><span class="nav-tag">Weekly Intelligence &middot; No. 017</span></div>
+</nav>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="kicker">Goude Group &middot; Weekly Intelligence</div>
+    <h1>The Brie<span class="kern-fi">f</span>ing.</h1>
+    <div class="mast-row">
+      <div class="standfirst">
+        <p><span class="lede-tag">This week's news:</span> Half of small business workers use AI to draft, not automate; hidden text in an email can hijack an AI agent; Copilot agents now bill by use; the FTC went after an AI income pitch; and Claude's small business plugin writes your Monday brief.</p>
+        <p>Read the whole thing in three minutes, or go deeper where it touches your business. We talk about the market here, not about ourselves.</p>
+      </div>
+      <div class="mast-meta">
+        No. 017<br>
+        November 9, 2026
+      </div>
+    </div>
+    <div class="mast-promise"><p><b>Every article comes with a working tool.</b> It runs right here in the page, it is free, and we do not need your information to use it. No signup, no download, nothing to fill in first. That holds for every article in every issue, back issues included.</p></div>
+    <div class="mast-rule"></div>
+  </div>
+</header>
+
+<div class="readkey">
+  <div class="readkey-inner">
+    <span><b>Headline &middot; 5 seconds</b></span>
+    <span><b>The brief &middot; under a minute</b></span>
+    <span><b>Go deeper &middot; the read, plus a free tool you keep</b></span>
+  </div>
+</div>
+
+<section class="contents">
+  <div class="contents-inner">
+    <span class="label">In this issue</span>
+    <div class="toc">
+      <a href="#t1"><span class="n">01</span><span class="t">Half of small business workers use AI. Almost none automate anything.</span><span class="go">Drafting wins</span><span class="tk">+ tool</span></a>
+      <a href="#t2"><span class="n">02</span><span class="t">Hidden text in an email can hijack an AI agent. Limit what it can reach.</span><span class="go">Agent access</span><span class="tk">+ tool</span></a>
+      <a href="#t3"><span class="n">03</span><span class="t">Copilot agents now cost extra per use. Set a spending cap.</span><span class="go">Copilot credits</span><span class="tk">+ tool</span></a>
+      <a href="#t4"><span class="n">04</span><span class="t">Skip AI vendors that promise income. The FTC went after one.</span><span class="go">AI income pitches</span><span class="tk">+ tool</span></a>
+      <a href="#t5"><span class="n">05</span><span class="t">Claude's small business plugin writes your Monday brief. Nothing sends without you.</span><span class="go">Monday brief</span><span class="tk">+ tool</span></a>
+    </div>
+    <p class="passnote"><b>Send it when it hits.</b> Every article here has its own link; the send button next to each one copies it, ready to text or email to the person who needs it. Back issues stay in the archive and their tools keep working, so nothing you forward goes stale.</p>
+    <div class="passrow">
+      <button class="share" type="button" data-share="issue" data-title="The Briefing, No. 017: Goude Group Weekly Intelligence"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v9"/><path d="M8.5 8.5 12 5l3.5 3.5"/><path d="M5 12v6a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 18v-6"/></svg><span class="sl">Send the whole issue</span></button>
+      <a class="arch-link" href="/briefing/archive/">Open the archive</a>
+    </div>
+    <div class="remind">
+      <p><b>Want a reminder when the next one is up?</b> Leave an email and we send one note a week. That is the whole program. We will not flood your inbox.</p>
+      <form class="signup inline" data-src="reminder row">
+        <input name="email" type="email" placeholder="you@company.com" aria-label="Email for the weekly reminder" required />
+        <button type="submit">Remind me</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 01 WORKS NOW ============ -->
+<section class="topic" id="t1">
+  <div class="topic-inner">
+    <div class="kicker"><span>01 / Works now</span><span class="rt">Brief &middot; 45 sec</span></div>
+    <h2>Half of small business workers use AI. Almost none automate anything.</h2>
+    <div class="brief">
+      <div>
+        <span class="label">What moved</span>
+        <p>On June 17 the U.S. Chamber of Commerce Foundation and Ipsos published the Main Street AI Monitor, a May survey of 1,070 workers at companies with 2 to 499 employees. Half use AI at work. Of those, 64% mainly use it for personal productivity: drafting, summarizing, brainstorming. Only 6% use it to automate workflows with minimal human involvement. Six in 10 put the time saved into more or better work.</p>
+      </div>
+      <div>
+        <span class="label">What it changes</span>
+        <p>The payoff at your size sits in everyday drafting, not in a build project. Among AI users who write or edit communications, 90% use AI for it. Research follows at 88%. The Chamber's separate October 2 report says 25% of small businesses see AI creating permanent jobs and 6% see it letting them cut headcount. Both reports come from a business group. Pick one drafting job per person and measure it.</p>
+      </div>
+      <div>
+        <span class="label">What not to do</span>
+        <p>Do not buy an automation platform before one person has a weekly drafting job that works. Do not send AI-written replies to customers unread. Do not count minutes saved until you subtract the minutes spent checking. Do not treat a survey of 1,070 workers as a result for your shop; time one task yourself.</p>
+      </div>
+    </div>
+    <div class="actions">
+      <button class="tool-open" type="button" data-tool-open="dd" aria-controls="dw-dd" aria-expanded="false"><span class="tk">Free tool</span><span class="tnm">The Drafting Dividend</span><span class="tar">&rarr;</span></button>
+      <button class="deep-toggle" data-deep="t1" aria-expanded="false">Go deeper <span class="arrow">+</span></button>
+      <button class="share" type="button" data-share="t1" data-title="Half of small business workers use AI. Almost none automate anything."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v9"/><path d="M8.5 8.5 12 5l3.5 3.5"/><path d="M5 12v6a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 18v-6"/></svg><span class="sl">Send this one</span></button>
+    </div>
+    <div class="deep">
+      <div class="deep-grid">
+        <div class="deep-main">
+          <h3>The tape</h3>
+          <div class="tape">
+            <div class="tape-row"><span class="d">May 8</span><span>Ipsos begins fieldwork for the Chamber Foundation's Main Street AI Monitor, polling 1,070 U.S. adults employed at companies with 2 to 499 employees. Fieldwork runs through May 11.</span></div>
+            <div class="tape-row"><span class="d">Jun 17</span><span>The Chamber Foundation publishes the Main Street AI Monitor. Half of small business workers use AI, 64% of them mainly for personal productivity, 6% for workflows with minimal human involvement. 59% put saved time into more or better work.</span></div>
+            <div class="tape-row"><span class="d">Oct 2</span><span>At an event in Detroit the Chamber's technology arm releases its Empowering Small Business report. It says AI adoption among small businesses is 66%, up from 23% in 2023, and 25% see AI creating permanent jobs against 6% reducing headcount.</span></div>
+            <div class="tape-row"><span class="d">Next</span><span>Your own timing decides it. Time one drafting task for two weeks, checking minutes included, before you buy a second tool or any automation. Both surveys are a business group's view, not your books.</span></div>
+          </div>
+          <h3>Drafting pays first, automation comes later</h3>
+          <p>Personal productivity means one person, one tool, one task. It needs no integration, no IT and no contract, which is why 64% of AI users land there. Automation needs a trigger, an owner and a failure plan, and only 6% have built one. That gap is not laziness. A draft has a human reader before it goes anywhere, so an error costs a rewrite. An automated workflow sends the error to a customer. The first stage teaches your team what the tool gets wrong in your business, and that knowledge is what makes the second stage safe.</p>
+          <p>So start where the Chamber's data points. Pick the three messages each person writes most: the quote follow-up, the schedule change, the vendor reply. Give each a saved prompt with your tone and your standard terms, and have the person edit before sending. Time the task for two weeks. The trade-off is sameness: drafts that skip your edit start to sound alike, and customers notice. Keep one human edit on anything with a price, a date or a promise in it. Automate only the message you have edited the same way ten times.</p>
+          <h3>The play</h3>
+          <ol>
+            <li>You, today: ask each person on your team to name the three messages they write most. Put the list in one shared doc.</li>
+            <li>Paste into ChatGPT, Claude or Gemini: "Here are three messages I send every week: [paste examples]. Write a reusable prompt for each that keeps my tone and my standard terms, and list what a person must check before sending."</li>
+            <li>Save each prompt where the tool keeps saved prompts, projects or custom instructions, so the team reuses it instead of retyping.</li>
+            <li>Have each person time one message by hand for a week, then with the prompt for two weeks. Write down drafting minutes and checking minutes separately.</li>
+            <li>Use The Drafting Dividend on this page to price the hours back at your loaded hourly cost.</li>
+            <li>At day 30, keep the prompts that saved time. Only then look at automating the one message you edit the same way every time.</li>
+          </ol>
+          <div class="sources">
+            <span class="label">Sources</span>
+            <p><a href="https://www.uschamberfoundation.org/workforce/half-of-small-business-workers-use-ai-most-to-boost-productivity-not-automate-jobs" target="_blank" rel="noopener">U.S. Chamber of Commerce Foundation: Main Street AI Monitor, 1,070 workers, June 17</a> &middot; <a href="https://www.uschamber.com/economy/the-chambers-free-enterprise-opportunity-tour-rolls-into-detroit-with-groundbreaking-new-data-on-how-ai-is-creating-small-business-jobs" target="_blank" rel="noopener">U.S. Chamber of Commerce: Empowering Small Business report, AI and small business jobs, October 2</a></p>
+          </div>
+        </div>
+        <aside class="deep-aside">
+          <div class="pull"><p>A draft gets read by a person before it goes out, so a wrong sentence costs a rewrite. Automation sends the same sentence straight to a customer.</p></div>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02 BEWARE ============ -->
+<section class="topic" id="t2">
+  <div class="topic-inner">
+    <div class="kicker"><span>02 / Beware</span><span class="rt">Brief &middot; 45 sec</span></div>
+    <h2>Hidden text in an email can hijack an AI agent. Limit what it can reach.</h2>
+    <div class="brief">
+      <div>
+        <span class="label">What moved</span>
+        <p>Radware researchers reported a zero-click flaw they named ShadowLeak in ChatGPT's Deep Research agent in June. In their demonstration a malicious email made the agent leak user data with no click or open by the user. OpenAI confirmed the fix on September 3. On December 24, ITPro reported OpenAI's write-up on protecting its ChatGPT Atlas browser agent, which calls prompt injection unlikely to ever be fully solved.</p>
+      </div>
+      <div>
+        <span class="label">What it changes</span>
+        <p>That flaw is patched. The pattern is not. An agent that reads your email and can also fetch or send things can obey instructions hidden in a message from a stranger. Every connector you give it, whether Gmail, Drive or your CRM, widens what a hidden instruction can reach. OpenAI's own wording means no vendor fix closes this for you. Your control is what the agent can see and send.</p>
+      </div>
+      <div>
+        <span class="label">What not to do</span>
+        <p>Do not connect an AI agent to the inbox that receives invoices, resumes and cold email from strangers. Do not give one agent Gmail, Drive and the CRM together. Do not let an agent send, delete or pay without a person approving it. Do not assume a patched flaw means the whole class of attack is gone. Do not let staff link personal AI accounts to work data.</p>
+      </div>
+    </div>
+    <div class="actions">
+      <button class="tool-open" type="button" data-tool-open="ar" aria-controls="dw-ar" aria-expanded="false"><span class="tk">Free tool</span><span class="tnm">The Access Rule</span><span class="tar">&rarr;</span></button>
+      <button class="deep-toggle" data-deep="t2" aria-expanded="false">Go deeper <span class="arrow">+</span></button>
+      <button class="share" type="button" data-share="t2" data-title="Hidden text in an email can hijack an AI agent. Limit what it can reach."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v9"/><path d="M8.5 8.5 12 5l3.5 3.5"/><path d="M5 12v6a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 18v-6"/></svg><span class="sl">Send this one</span></button>
+    </div>
+    <div class="deep">
+      <div class="deep-grid">
+        <div class="deep-main">
+          <h3>The tape</h3>
+          <div class="tape">
+            <div class="tape-row"><span class="d">Jun</span><span>Radware reports the ShadowLeak flaw in ChatGPT's Deep Research agent to OpenAI. In the researchers' demonstration a crafted email makes the agent leak user data with no click or open from the user, which is why it is called zero-click.</span></div>
+            <div class="tape-row"><span class="d">Sep 3</span><span>OpenAI confirms the ShadowLeak fix, per Ynet's report of the Radware research. The patch closes that one path in that one agent. It does not change what any other agent you connect can read or send.</span></div>
+            <div class="tape-row"><span class="d">Dec 24</span><span>ITPro reports OpenAI's write-up on hardening ChatGPT Atlas. It describes prompt injection as a serious threat for AI browsers and as a problem unlikely to ever be fully solved. Your permission settings stay your job.</span></div>
+            <div class="tape-row"><span class="d">Next</span><span>No patch date applies to you. Before your next agent trial, write the list of accounts it will read and name the person who approves what it sends.</span></div>
+          </div>
+          <h3>Hidden instructions ride in on ordinary mail</h3>
+          <p>An AI agent reads text the way you read an email, but it cannot reliably tell your instructions from an instruction written into the page. A stranger can put a line in an invoice email asking the agent to collect the customer list and send it out. The agent reading that inbox sees it as part of the job. Radware showed this working without a click. The danger is a combination of three things: untrusted text coming in, private data within reach, and a way to send something out. Remove any one of the three and the attack has no path.</p>
+          <p>Start with a connector list. For every AI tool your team uses, write down which accounts it can read and whether it can send. Give agents a separate mailbox or shared folder holding only the documents the job needs, not the owner's inbox. Turn on approval before send for anything that leaves the company. The trade-off is friction: an agent that asks first is slower. Accept that for the first 60 days, then loosen one permission at a time, and write down which one you loosened and why.</p>
+          <h3>The play</h3>
+          <ol>
+            <li>You, this week: list every AI tool that connects to email, Drive or your CRM, and which account each one uses.</li>
+            <li>Disconnect any agent that reads the inbox receiving invoices, resumes or cold email until you have decided it needs to.</li>
+            <li>Paste into ChatGPT, Claude or Gemini: "Here is how we plan to use an AI agent: [describe the job]. List every account and file it needs to read, every place it can send or post, and what a hidden instruction in an incoming message could make it do. Then tell me the smallest access that still does the job."</li>
+            <li>Create a separate mailbox or shared folder for the agent with only the documents that job needs.</li>
+            <li>Turn on approve-before-send in each tool, and name the person who approves.</li>
+            <li>Use The Access Rule on this page to write the one-page agent access policy, and give it to your team.</li>
+          </ol>
+          <div class="sources">
+            <span class="label">Sources</span>
+            <p><a href="https://www.ynetnews.com/tech-and-digital/article/hyddec003ee" target="_blank" rel="noopener">Ynet: Radware finds ShadowLeak, a zero-click ChatGPT agent flaw, fixed September 3</a> &middot; <a href="https://www.itpro.com/technology/artificial-intelligence/openai-chatgpt-atlas-ai-browser-prompt-injection-attack-risk" target="_blank" rel="noopener">ITPro: OpenAI on protecting ChatGPT Atlas from prompt injection, December 24</a></p>
+          </div>
+        </div>
+        <aside class="deep-aside">
+          <div class="pull"><p>The attack needs three things at once: text from a stranger, private data within reach, and a way out. Take any one away and the hidden instruction has nowhere to go.</p></div>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 PRICE ============ -->
+<section class="topic" id="t3">
+  <div class="topic-inner">
+    <div class="kicker"><span>03 / Price</span><span class="rt">Brief &middot; 45 sec</span></div>
+    <h2>Copilot agents now cost extra per use. Set a spending cap.</h2>
+    <div class="brief">
+      <div>
+        <span class="label">What moved</span>
+        <p>Microsoft's usage-based billing page, updated November 3, lists services now billed in Copilot Credits: Copilot Cowork, advanced work in SharePoint and OneDrive, Copilot Code, Teams Phone Agent, the Work IQ API and Copilot Managed Runtime. Four of the seven require a Copilot license, so credits come on top of the seat. The setting that adds future metered services to a spending policy is on by default.</p>
+      </div>
+      <div>
+        <span class="label">What it changes</span>
+        <p>A flat seat price is no longer your whole Copilot bill. One third-party guide reports that new Copilot Business purchases carry a default cap of 4,000 credits per user per month at $0.01 a credit. That is up to $40 per user on top of the seat, or $800 a month for 20 users. It is a ceiling, billed on actual use. The guide gives October 19 for direct buyers and December 1 for resellers; confirm yours.</p>
+      </div>
+      <div>
+        <span class="label">What not to do</span>
+        <p>Do not add seats or agent features before you open Copilot, then Cost management, in the admin center. Do not leave Auto-apply new services on if you want to approve each new metered feature. Do not assume the seat price is the whole bill. Do not give every employee an agent feature before one person has run it for a month. Do not let a reseller set your limit without telling you the number.</p>
+      </div>
+    </div>
+    <div class="actions">
+      <button class="tool-open" type="button" data-tool-open="cc" aria-controls="dw-cc" aria-expanded="false"><span class="tk">Free tool</span><span class="tnm">The Credit Cap</span><span class="tar">&rarr;</span></button>
+      <button class="deep-toggle" data-deep="t3" aria-expanded="false">Go deeper <span class="arrow">+</span></button>
+      <button class="share" type="button" data-share="t3" data-title="Copilot agents now cost extra per use. Set a spending cap."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v9"/><path d="M8.5 8.5 12 5l3.5 3.5"/><path d="M5 12v6a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 18v-6"/></svg><span class="sl">Send this one</span></button>
+    </div>
+    <div class="deep">
+      <div class="deep-grid">
+        <div class="deep-main">
+          <h3>The tape</h3>
+          <div class="tape">
+            <div class="tape-row"><span class="d">Jul 17</span><span>Microsoft's pay-as-you-go page for Copilot Chat and SharePoint agents carries this date. It says billing is disabled by default and an administrator enables it, with charges flowing through an Azure subscription.</span></div>
+            <div class="tape-row"><span class="d">Oct 19</span><span>Per one third-party guide citing a Microsoft message center post, new direct purchases of Microsoft 365 Copilot Business begin including usage-based billing by default, with a cap of 4,000 Copilot Credits per user per month.</span></div>
+            <div class="tape-row"><span class="d">Oct 30</span><span>Microsoft dates its usage-based billing overview October 30 and lists Copilot Cowork, advanced work in SharePoint and OneDrive, Copilot Code and Teams Phone Agent as services billed in credits. Auto-apply new services is on by default.</span></div>
+            <div class="tape-row"><span class="d">Dec 1</span><span>Reseller purchases follow, per the third-party guide, moved from November 2. Check your own date and your limit in the admin center before then. Next year's renewal is the point to price the real total.</span></div>
+          </div>
+          <h3>The seat price is now the floor</h3>
+          <p>Software has billed this way for years: a flat fee for access, a meter for the part that scales. Microsoft is now applying it to its newest agent features. For you the shift is predictability. A seat price scales with headcount and stays put. A credit price scales with how much your team uses the feature, and enthusiasm is exactly what drives that number up. The first month of a popular agent is the month you are least able to forecast, and the invoice arrives through your Azure subscription or your reseller, not in the place you check for the seat price.</p>
+          <p>Set three numbers before the first bill: a company-wide monthly limit, a lower per-user limit, and an alert at half of each. Microsoft's admin center puts these under Copilot, then Cost management. Turn off Auto-apply new services if you want to approve each new metered feature before it can spend. The trade-off is that people will hit a wall and ask for more, which is the point: every request tells you which job is worth paying for. Review the consumption tab monthly and raise limits only for named jobs.</p>
+          <h3>The play</h3>
+          <ol>
+            <li>You, this week: open the Microsoft 365 admin center, go to Copilot, then Cost management, and write down every spending policy and its limit. If you buy through a reseller, email them for the number.</li>
+            <li>Set a company-wide monthly limit and a lower per-user limit. Use The Credit Cap on this page to price the worst case.</li>
+            <li>Add alerts at a percentage of each limit, sent to you and to whoever pays the bill.</li>
+            <li>Turn off Auto-apply new services on policies where you want to approve each new metered feature.</li>
+            <li>Paste into ChatGPT, Claude or Gemini: "Here is our Copilot setup: [seats, features in use]. Draft five questions for our Microsoft reseller about usage billing: default limits, who can change them, how overages are invoiced, and how to get a spending report."</li>
+            <li>Review consumption monthly, and raise a limit only for a named job.</li>
+          </ol>
+          <div class="sources">
+            <span class="label">Sources</span>
+            <p><a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-overview-copilot-credits" target="_blank" rel="noopener">Microsoft Learn: usage-based billing and cost management for Copilot Credits</a> &middot; <a href="https://learn.microsoft.com/microsoft-365/copilot/pay-as-you-go/overview" target="_blank" rel="noopener">Microsoft Learn: Copilot pay-as-you-go service overview</a> &middot; <a href="https://origami.sa/en/blog/microsoft-365-copilot-usage-based-billing/" target="_blank" rel="noopener">Origami: default usage-based billing for Copilot Business, dates and 4,000-credit cap</a></p>
+          </div>
+        </div>
+        <aside class="deep-aside">
+          <div class="pull"><p>A seat is billed whether anyone logs in. A credit is billed only when someone does, so your busiest month is also your most expensive.</p></div>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 SKIP IT ============ -->
+<section class="topic" id="t4">
+  <div class="topic-inner">
+    <div class="kicker"><span>04 / Skip it</span><span class="rt">Brief &middot; 45 sec</span></div>
+    <h2>Skip AI vendors that promise income. The FTC went after one.</h2>
+    <div class="brief">
+      <div>
+        <span class="label">What moved</span>
+        <p>On March 24 the FTC announced a settlement with Air AI, five related companies and three owners, in a case filed in August 2025. The FTC alleges they falsely claimed buyers would likely earn substantial income and had refund or buy-back guarantees. The proposed order, filed in Arizona, carries an $18 million judgment, largely suspended because they cannot pay it, and bans them from selling business opportunities.</p>
+      </div>
+      <div>
+        <span class="label">What it changes</span>
+        <p>The FTC says Air AI misled many entrepreneurs and small businesses, and CFO Dive reports it collected roughly $19 million from customers. The complaint alleges it also skipped the disclosure documents and earnings claims statements the Business Opportunity Rule requires. You will hear this pitch from other sellers: buy the package, income follows. A vendor that guarantees a return but will not put it in the contract is selling the claim, not the product.</p>
+      </div>
+      <div>
+        <span class="label">What not to do</span>
+        <p>Do not pay for an AI package whose pitch leads with income you will earn. Do not accept a verbal refund promise; get it in the contract. Do not pay a large fee before you have called a customer of the vendor yourself. Do not skip the written earnings statement; a seller who will not give one has told you something. Do not treat the vendor's best case as the typical case.</p>
+      </div>
+    </div>
+    <div class="actions">
+      <button class="tool-open" type="button" data-tool-open="vt" aria-controls="dw-vt" aria-expanded="false"><span class="tk">Free tool</span><span class="tnm">The Vendor Test</span><span class="tar">&rarr;</span></button>
+      <button class="deep-toggle" data-deep="t4" aria-expanded="false">Go deeper <span class="arrow">+</span></button>
+      <button class="share" type="button" data-share="t4" data-title="Skip AI vendors that promise income. The FTC went after one."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v9"/><path d="M8.5 8.5 12 5l3.5 3.5"/><path d="M5 12v6a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 18v-6"/></svg><span class="sl">Send this one</span></button>
+    </div>
+    <div class="deep">
+      <div class="deep-grid">
+        <div class="deep-main">
+          <h3>The tape</h3>
+          <div class="tape">
+            <div class="tape-row"><span class="d">Feb 2023</span><span>From at least this month, the FTC alleges, Air AI and its owners falsely claimed buyers would earn substantial income and misrepresented refund policies, buy-back guarantees and the risk of losing money.</span></div>
+            <div class="tape-row"><span class="d">Aug 2025</span><span>The FTC files its complaint in the District of Arizona against Air AI, five related companies and owners Caleb Maddix, Ryan O'Donnell and Thomas Lancer, citing the Telemarketing Sales Rule and the Business Opportunity Rule.</span></div>
+            <div class="tape-row"><span class="d">Mar 24</span><span>The FTC announces the settlement after a 2-0 vote. The proposed order has an $18 million judgment, largely suspended, $50,000 payable for consumer relief, and a ban on marketing business opportunities.</span></div>
+            <div class="tape-row"><span class="d">Next</span><span>A stipulated order has the force of law once a district court judge approves and signs it. Until you hold a vendor's earnings promise in writing, treat it as unproven.</span></div>
+          </div>
+          <h3>What a real AI vendor puts in writing</h3>
+          <p>Every genuine AI tool has a price, a scope and a way out. Air AI, per the FTC, sold an income story instead. The tell is the order of the pitch. A tool you can use leads with what it does and what it costs per month. An income pitch leads with what you will make, and the product comes second. According to CFO Dive, the complaint says it told customers they would earn back tens of thousands of dollars within 30 days. When the first number you hear is revenue, the product has not earned the right to be believed.</p>
+          <p>Run every AI purchase through five questions. What does it do on day one, in your business? What is the monthly cost after the trial? What is the refund term, in the contract? Which customer your size can you call? What happens to your data and your logins if you cancel? Then buy one paid month, not a year. The trade-off is a higher monthly price and a lost discount. Take that deal; it is cheaper than a year you cannot get back.</p>
+          <h3>The play</h3>
+          <ol>
+            <li>You, today: list every AI product you pay for or have been pitched this year, with the monthly cost and the promise made.</li>
+            <li>For each one, find the promise in writing: the contract, the proposal or the website. A claim that exists only on a call does not count.</li>
+            <li>Paste into ChatGPT, Claude or Gemini: "Here is a vendor pitch and contract for an AI product: [paste]. List every claim about revenue, savings or results, say which are in the contract and which are only in the pitch, and list the refund and cancellation terms."</li>
+            <li>Call two customers of the vendor at your size. Ask what the tool did in the first month and what they pay now.</li>
+            <li>Use The Vendor Test on this page to write the questions, and send them before you sign anything.</li>
+            <li>Buy one month, not a year, and set a day-30 check against the number the vendor promised.</li>
+          </ol>
+          <div class="sources">
+            <span class="label">Sources</span>
+            <p><a href="https://ftc.gov/news-events/news/press-releases/2026/03/air-ai-its-owners-will-be-banned-marketing-business-opportunities-settle-ftc-charges-company-misled" target="_blank" rel="noopener">FTC: Air AI and its owners will be banned from marketing business opportunities, March 24</a> &middot; <a href="https://cfodive.com/news/ai-startup-settles-ftc-deception-charges/815892/" target="_blank" rel="noopener">CFO Dive: AI startup settles FTC deception charges, March 26</a></p>
+          </div>
+        </div>
+        <aside class="deep-aside">
+          <div class="pull"><p>A real product can be described by what it does on a Tuesday. A pitch that can only describe your future revenue is selling the story, not the software.</p></div>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 05 STEAL THIS ============ -->
+<section class="topic" id="t5">
+  <div class="topic-inner">
+    <div class="kicker"><span>05 / Steal this</span><span class="rt">Brief &middot; 45 sec</span></div>
+    <h2>Claude's small business plugin writes your Monday brief. Nothing sends without you.</h2>
+    <div class="brief">
+      <div>
+        <span class="label">What moved</span>
+        <p>Anthropic launched Claude for Small Business on May 13, built on Claude Cowork, with 15 prepackaged skills and connectors including QuickBooks, PayPal, HubSpot and Google Workspace, per SiliconANGLE. Anthropic's tutorial lists workflows including /monday-brief, /speed-to-lead and /report-pack, and skills for inbox, invoice chasing and contract review. It needs a Pro, Max, Ultra, Team or Enterprise plan.</p>
+      </div>
+      <div>
+        <span class="label">What it changes</span>
+        <p>This is a standing Monday meeting you run in one request. It reads tools such as Gmail and QuickBooks and puts what needs you on one page. Anthropic's tutorial says skills draft, propose and stage work, and nothing sends, posts or pays until you approve. Claude reads only what your account permissions allow. The tutorial lists no separate price, only the eligible plans, so check what your plan costs.</p>
+      </div>
+      <div>
+        <span class="label">What not to do</span>
+        <p>Do not connect every tool on day one; start with your inbox and accounting. Do not approve a drafted email you have not read. Do not let it set prices, sign anything or send numbers to your accountant unreviewed; Anthropic leaves those decisions with you. Do not treat the brief as your books; check one number against QuickBooks every week.</p>
+      </div>
+    </div>
+    <div class="actions">
+      <button class="tool-open" type="button" data-tool-open="mb" aria-controls="dw-mb" aria-expanded="false"><span class="tk">Free tool</span><span class="tnm">The Monday Brief</span><span class="tar">&rarr;</span></button>
+      <button class="deep-toggle" data-deep="t5" aria-expanded="false">Go deeper <span class="arrow">+</span></button>
+      <button class="share" type="button" data-share="t5" data-title="Claude's small business plugin writes your Monday brief. Nothing sends without you."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v9"/><path d="M8.5 8.5 12 5l3.5 3.5"/><path d="M5 12v6a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 18v-6"/></svg><span class="sl">Send this one</span></button>
+    </div>
+    <div class="deep">
+      <div class="deep-grid">
+        <div class="deep-main">
+          <h3>The tape</h3>
+          <div class="tape">
+            <div class="tape-row"><span class="d">May 13</span><span>Anthropic launches Claude for Small Business on Claude Cowork. SiliconANGLE reports 15 prepackaged skills and seven connectors: QuickBooks, PayPal, HubSpot, Canva, Docusign, Google Workspace and Microsoft 365.</span></div>
+            <div class="tape-row"><span class="d">Now</span><span>Anthropic's tutorial lists the eligible plans: Pro, Max, Ultra, Team and Enterprise. Setup is Customize, then Plugins, then Discover, then Small Business. Skills draft and stage work, and nothing sends, posts or pays without approval.</span></div>
+            <div class="tape-row"><span class="d">Day 7</span><span>Your first real test. Run /monday-brief against last week's real inbox and invoices. Check three numbers by hand and edit the questions until the page matches what you would have found yourself.</span></div>
+            <div class="tape-row"><span class="d">Next</span><span>Day 30: keep the brief if it caught something you would have missed. Add one more connector only after a month of numbers that match. Pricing beyond your plan is not on the tutorial page.</span></div>
+          </div>
+          <h3>Run the same meeting every Monday</h3>
+          <p>Most owners start the week by opening five tabs. The brief replaces that with one request: what came in, what is overdue, what needs you before Wednesday. The value is not speed. It is that the same questions get asked in the same order every week, so a missed invoice or an unanswered quote shows up as a pattern instead of a surprise. Anthropic's setup step lets you ask Claude to customize the plugin for your business and save it. Change the questions to match your work: jobs scheduled, quotes older than seven days, customers who have gone quiet.</p>
+          <p>Set it up in an hour. Add the Small Business plugin under Customize, then Plugins, connect Gmail and QuickBooks, and run /monday-brief once. Read the draft against the real inbox and the real aging report. Fix the questions until the brief matches what you would have found yourself. The trade-off is trust: a brief that is 90 percent right still hides the other 10, so check one number a week against QuickBooks and connect only the tools the brief reads until you have done that for a month.</p>
+          <h3>The play</h3>
+          <ol>
+            <li>You, this week: confirm you have a Claude Pro, Max, Team or Enterprise plan. If not, price one seat against the hours the brief gives back.</li>
+            <li>In Claude, select Customize, then Plugins, open Discover, pick Small Business and add it.</li>
+            <li>Connect only Gmail and QuickBooks, or the accounting tool you actually use. Skip the rest for now.</li>
+            <li>Paste: "Customize this plugin for my business. We are a [type of business] with [number] people. Each Monday I need: invoices overdue more than 14 days, quotes sent more than 7 days ago with no reply, customers who have gone quiet, and anything in my inbox that needs me this week."</li>
+            <li>Run /monday-brief. Check three numbers against QuickBooks and your inbox. Edit the questions until they match your week.</li>
+            <li>Use The Monday Brief on this page to write the standing instructions and approval rules in one block you can paste.</li>
+          </ol>
+          <div class="sources">
+            <span class="label">Sources</span>
+            <p><a href="https://academy.claude.com/tutorials/how-to-install-the-claude-for-small-business-plugin" target="_blank" rel="noopener">Anthropic Academy: how to install and use the Claude for Small Business plugin</a> &middot; <a href="https://siliconangle.com/2026/05/13/anthropic-launches-claude-small-business/" target="_blank" rel="noopener">SiliconANGLE: Anthropic launches Claude for Small Business, May 13</a></p>
+          </div>
+        </div>
+        <aside class="deep-aside">
+          <div class="pull"><p>Weekly consistency beats weekly cleverness. The same five questions asked in the same order surface the overdue invoice before it becomes a write-off.</p></div>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CLOSE ============ -->
+<section class="close-field">
+  <div class="close-inner">
+    <div>
+      <span class="label">Next issue</span>
+      <h2>Five more things will move by Monday. We will bring the tools.</h2>
+    </div>
+    <div class="close-copy">
+      <p>The Briefing arrives weekly: what moved, what it changes, what not to do, and a working tool for each. Every issue gives the tools away, free and built for the week they cover. No product tours, no victory laps. If it stops earning the read, unsubscribe.</p>
+      <form class="signup" id="signupForm" data-src="close section">
+        <input name="email" type="email" placeholder="you@company.com" aria-label="Email" required />
+        <button type="submit">Get the next one</button>
+      </form>
+    </div>
+  </div>
+  <div class="pass-it">
+    <span class="label">Back issue</span>
+    <p>This is back issue No. 017. Every tool in it still runs. <a href="/briefing/">Read the current issue</a> &middot; <a href="/briefing/archive/">Open the archive</a></p>
+  </div>
+  <div class="partner">
+    <div class="partner-note">
+      <span class="label">One more thing</span>
+      <p>If something in here lands on a problem you are already working, and you would rather not work it alone, write to <a href="mailto:hello@goudegroup.com">hello@goudegroup.com</a> and tell us what you are exploring. You get a reply from a person, not a sequence.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-grid">
+    <a href="/" class="brand" aria-label="GOUDE group home"><img src="/goude-logo.png" alt="GOUDE group" /></a>
+    <div class="foot-meta">
+      Brand architecture for the AI-shaped company<br>
+      Exploring something? <a href="mailto:hello@goudegroup.com">hello@goudegroup.com</a><br>
+      &copy; 2026 The Goude Group<br>
+      <a href="/privacy/">Privacy Policy</a> &middot; <a href="/terms/">Terms of Service</a>
+    </div>
+  </div>
+</footer>
+
+<div class="scrim" data-tool-close hidden></div>
+<div class="drawers">
+  <aside class="drawer" id="dw-dd" role="dialog" aria-modal="false" aria-label="The Drafting Dividend" aria-hidden="true">
+    <div class="drawer-head">
+      <span class="dh-k">Free tool</span>
+      <button class="drawer-x" type="button" data-tool-close aria-label="Close">&times;</button>
+    </div>
+    <div class="drawer-body">
+      <div class="tool" data-tool="dd">
+            <span class="tlabel">live</span>
+            <span class="tname">The Drafting Dividend</span>
+            <span class="tsub">Four numbers. It prices the drafting time your team gets back each month, then takes out the minutes spent checking.</span>
+            <span class="tfree">Free to use, like every tool in every issue</span>
+            <div class="fieldset">
+              <div><label class="fl" for="dd-people">People who will use it</label><input id="dd-people" type="number" inputmode="numeric" min="0" placeholder="e.g. 6" data-live="dd" /></div>
+              <div><label class="fl" for="dd-mins">Minutes saved per person per week</label><input id="dd-mins" type="number" inputmode="numeric" min="0" placeholder="e.g. 90" data-live="dd" /></div>
+              <div><label class="fl" for="dd-cost">Loaded hourly cost of that person</label><input id="dd-cost" type="number" inputmode="numeric" min="0" placeholder="e.g. 40" data-live="dd" /></div>
+              <div><label class="fl" for="dd-check">Minutes spent checking per person per week</label><input id="dd-check" type="number" inputmode="numeric" min="0" placeholder="e.g. 20" data-live="dd" /></div>
+            </div>
+            <div class="readout" id="dd-readout" style="display:none">
+              <div class="big" id="dd-big">$0</div>
+              <div class="cap" id="dd-cap"></div>
+            </div>
+          </div>
+
+    </div>
+  </aside>
+  <aside class="drawer" id="dw-ar" role="dialog" aria-modal="false" aria-label="The Access Rule" aria-hidden="true">
+    <div class="drawer-head">
+      <span class="dh-k">Free tool</span>
+      <button class="drawer-x" type="button" data-tool-close aria-label="Close">&times;</button>
+    </div>
+    <div class="drawer-body">
+      <div class="tool" data-tool="ar">
+            <span class="tlabel">writes the policy</span>
+            <span class="tname">The Access Rule</span>
+            <span class="tsub">Four inputs. It writes your one-page rule for what each AI agent can read, send and do, with an approver named.</span>
+            <span class="tfree">Free to use, like every tool in every issue</span>
+            <div class="fieldset">
+              <div><label class="fl" for="ar-co">Company name</label><input id="ar-co" type="text" placeholder="e.g. Harlow Plumbing" /></div>
+              <div><label class="fl" for="ar-tools">AI tools and the account each connects to (one per line)</label><textarea id="ar-tools" rows="4" placeholder="ChatGPT agent: owner Gmail
+Copilot: SharePoint"></textarea></div>
+              <div><label class="fl" for="ar-appr">Person who approves what an agent sends</label><input id="ar-appr" type="text" placeholder="e.g. Dana, office manager" /></div>
+              <div><label class="fl" for="ar-days">Review the rule every</label>
+                <select id="ar-days"><option value="30">30 days</option><option value="60">60 days</option><option value="90">90 days</option></select>
+              </div>
+            </div>
+            <button class="tbtn" type="button" data-build="ar">Write the access rule</button>
+            <div class="out" id="ar-out"></div>
+            <button class="tbtn ghost" type="button" data-copy="ar-out" style="display:none" id="ar-copy">Copy to clipboard</button>
+          </div>
+
+    </div>
+  </aside>
+  <aside class="drawer" id="dw-cc" role="dialog" aria-modal="false" aria-label="The Credit Cap" aria-hidden="true">
+    <div class="drawer-head">
+      <span class="dh-k">Free tool</span>
+      <button class="drawer-x" type="button" data-tool-close aria-label="Close">&times;</button>
+    </div>
+    <div class="drawer-body">
+      <div class="tool" data-tool="cc">
+            <span class="tlabel">live</span>
+            <span class="tname">The Credit Cap</span>
+            <span class="tsub">Four numbers. It prices the worst-case Copilot bill if every seat uses its full credit limit, and suggests a starting cap.</span>
+            <span class="tfree">Free to use, like every tool in every issue</span>
+            <div class="fieldset">
+              <div><label class="fl" for="cc-seats">Copilot seats</label><input id="cc-seats" type="number" inputmode="numeric" min="0" placeholder="e.g. 20" data-live="cc" /></div>
+              <div><label class="fl" for="cc-lim">Credit limit per user per month</label><input id="cc-lim" type="number" inputmode="numeric" min="0" placeholder="e.g. 4000" data-live="cc" /></div>
+              <div><label class="fl" for="cc-price">Price per credit in dollars</label><input id="cc-price" type="number" inputmode="numeric" min="0" placeholder="e.g. 0.01" data-live="cc" /></div>
+              <div><label class="fl" for="cc-seatp">Seat price per month</label><input id="cc-seatp" type="number" inputmode="numeric" min="0" placeholder="e.g. 21" data-live="cc" /></div>
+            </div>
+            <div class="readout" id="cc-readout" style="display:none">
+              <div class="big" id="cc-big">$0</div>
+              <div class="cap" id="cc-cap"></div>
+            </div>
+          </div>
+
+    </div>
+  </aside>
+  <aside class="drawer" id="dw-vt" role="dialog" aria-modal="false" aria-label="The Vendor Test" aria-hidden="true">
+    <div class="drawer-head">
+      <span class="dh-k">Free tool</span>
+      <button class="drawer-x" type="button" data-tool-close aria-label="Close">&times;</button>
+    </div>
+    <div class="drawer-body">
+      <div class="tool" data-tool="vt">
+            <span class="tlabel">writes the email</span>
+            <span class="tname">The Vendor Test</span>
+            <span class="tsub">Five inputs. It writes the email that asks an AI vendor to put its result, refund and exit terms in writing before you sign.</span>
+            <span class="tfree">Free to use, like every tool in every issue</span>
+            <div class="fieldset">
+              <div><label class="fl" for="vt-vendor">Vendor name</label><input id="vt-vendor" type="text" placeholder="e.g. Northbeam AI" /></div>
+              <div><label class="fl" for="vt-product">Product</label><input id="vt-product" type="text" placeholder="e.g. AI phone receptionist" /></div>
+              <div><label class="fl" for="vt-price">Price they quoted</label><input id="vt-price" type="text" placeholder="e.g. $499 a month" /></div>
+              <div><label class="fl" for="vt-claim">The result they promised</label><textarea id="vt-claim" rows="3" placeholder="e.g. Pays for itself in 30 days"></textarea></div>
+              <div><label class="fl" for="vt-who">Your name</label><input id="vt-who" type="text" placeholder="e.g. Sam Rivera" /></div>
+            </div>
+            <button class="tbtn" type="button" data-build="vt">Write the vendor email</button>
+            <div class="out" id="vt-out"></div>
+            <button class="tbtn ghost" type="button" data-copy="vt-out" style="display:none" id="vt-copy">Copy to clipboard</button>
+          </div>
+
+    </div>
+  </aside>
+  <aside class="drawer" id="dw-mb" role="dialog" aria-modal="false" aria-label="The Monday Brief" aria-hidden="true">
+    <div class="drawer-head">
+      <span class="dh-k">Free tool</span>
+      <button class="drawer-x" type="button" data-tool-close aria-label="Close">&times;</button>
+    </div>
+    <div class="drawer-body">
+      <div class="tool" data-tool="mb">
+            <span class="tlabel">writes the setup</span>
+            <span class="tname">The Monday Brief</span>
+            <span class="tsub">Five inputs. It writes the setup prompt and standing rules for a weekly business brief that drafts everything and sends nothing.</span>
+            <span class="tfree">Free to use, like every tool in every issue</span>
+            <div class="fieldset">
+              <div><label class="fl" for="mb-co">Company name</label><input id="mb-co" type="text" placeholder="e.g. Harlow Plumbing" /></div>
+              <div><label class="fl" for="mb-type">What kind of business</label><input id="mb-type" type="text" placeholder="e.g. plumbing and heating contractor" /></div>
+              <div><label class="fl" for="mb-over">Flag invoices overdue by (days)</label><input id="mb-over" type="number" inputmode="numeric" min="0" placeholder="e.g. 14" /></div>
+              <div><label class="fl" for="mb-quiet">Flag customers silent for (days)</label><input id="mb-quiet" type="number" inputmode="numeric" min="0" placeholder="e.g. 60" /></div>
+              <div><label class="fl" for="mb-tools">Tools it is allowed to read</label><input id="mb-tools" type="text" placeholder="e.g. Gmail and QuickBooks" /></div>
+            </div>
+            <button class="tbtn" type="button" data-build="mb">Write the Monday brief</button>
+            <div class="out" id="mb-out"></div>
+            <button class="tbtn ghost" type="button" data-copy="mb-out" style="display:none" id="mb-copy">Copy to clipboard</button>
+          </div>
+
+    </div>
+  </aside>
+</div>
+
+<script>
+const NEWSLETTER_ENDPOINT='https://formspree.io/f/xrenkbwg';
+const ISSUE_URL='https://goudegroup.com/briefing/archive/no-017/';
+
+/* nav scroll state */
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>40),{passive:true});
+
+const $=(s,r=document)=>r.querySelector(s);
+const money=n=>'$'+Math.round(n).toLocaleString('en-US');
+
+/* one delegated listener for toggles, builds, copies, shares */
+document.addEventListener('click',e=>{
+  const t=e.target.closest('[data-deep],[data-build],[data-copy],[data-share],[data-tool-open],[data-tool-close]');
+  if(!t) return;
+
+  if(t.hasAttribute('data-tool-close')){ closeDrawer(); return; }
+  if(t.dataset.toolOpen){ openDrawer(t.dataset.toolOpen,t); return; }
+
+  if(t.dataset.deep){
+    const topic=t.closest('.topic');
+    const open=topic.classList.toggle('open');
+    t.setAttribute('aria-expanded',open?'true':'false');
+    t.firstChild.textContent=open?'Close ':'Go deeper ';
+    return;
+  }
+  if(t.dataset.build){ build(t.dataset.build); return; }
+  if(t.dataset.copy){
+    const box=document.getElementById(t.dataset.copy);
+    if(box){ copyText(box.textContent,()=>{
+      const o=t.textContent; t.textContent='Copied'; setTimeout(()=>t.textContent=o,1400); }); }
+    return;
+  }
+  if(t.dataset.share){ doShare(t); return; }
+});
+
+/* ---------- the free tool, as a drawer ---------- */
+const scrim=document.querySelector('.scrim');
+let openTool=null, lastOpener=null;
+function openDrawer(pre,btn){
+  if(openTool===pre){ closeDrawer(); return; }
+  if(openTool) closeDrawer(true);
+  const d=document.getElementById('dw-'+pre);
+  if(!d) return;
+  openTool=pre; lastOpener=btn||null;
+  scrim.hidden=false;
+  requestAnimationFrame(()=>{ scrim.classList.add('on'); d.classList.add('on'); });
+  d.setAttribute('aria-hidden','false');
+  if(btn) btn.setAttribute('aria-expanded','true');
+  document.body.style.overflow='hidden';
+  const f=d.querySelector('input,textarea,select,button');
+  if(f) setTimeout(()=>f.focus({preventScroll:true}),340);
+}
+function closeDrawer(quiet){
+  if(!openTool) return;
+  const d=document.getElementById('dw-'+openTool);
+  if(d){ d.classList.remove('on'); d.setAttribute('aria-hidden','true'); }
+  const b=document.querySelector('[data-tool-open="'+openTool+'"]');
+  if(b) b.setAttribute('aria-expanded','false');
+  openTool=null;
+  if(!quiet){
+    scrim.classList.remove('on');
+    setTimeout(()=>{ if(!openTool) scrim.hidden=true; },340);
+    document.body.style.overflow='';
+    if(lastOpener) lastOpener.focus({preventScroll:true});
+  }
+  lastOpener=null;
+}
+addEventListener('keydown',e=>{ if(e.key==='Escape') closeDrawer(); });
+
+/* ---------- sharing ---------- */
+function shareLink(id){ return id==='issue'?ISSUE_URL:ISSUE_URL+'#'+id; }
+function flash(btn,msg){
+  const sl=btn.querySelector('.sl'); if(!sl) return;
+  const o=sl.textContent; sl.textContent=msg||'Link copied';
+  setTimeout(()=>{ sl.textContent=o; },1600);
+}
+function copyText(text,done){
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(done,()=>legacyCopy(text,done));
+  }else{ legacyCopy(text,done); }
+}
+function legacyCopy(text,done){
+  const ta=document.createElement('textarea');
+  ta.value=text; ta.setAttribute('readonly','');
+  ta.style.position='fixed'; ta.style.left='-9999px';
+  document.body.appendChild(ta); ta.select();
+  try{ document.execCommand('copy'); }catch(err){}
+  document.body.removeChild(ta);
+  if(done) done();
+}
+function doShare(btn){
+  const url=shareLink(btn.dataset.share);
+  const title=btn.dataset.title||document.title;
+  if(navigator.share){
+    navigator.share({title:title,url:url}).catch(()=>{});
+  }else{
+    copyText(url,()=>flash(btn,'Link copied'));
+  }
+}
+/* a link ending in #tN lands with that article's go-deeper open */
+function openFromHash(){
+  const h=(location.hash||'').replace('#','');
+  if(!/^t[1-5]$/.test(h)) return;
+  const topic=document.getElementById(h);
+  if(!topic||topic.classList.contains('open')) return;
+  topic.classList.add('open');
+  const b=topic.querySelector('.deep-toggle');
+  if(b){ b.setAttribute('aria-expanded','true'); b.firstChild.textContent='Close '; }
+  setTimeout(()=>{ topic.scrollIntoView({behavior:'smooth',block:'start'}); },80);
+}
+addEventListener('hashchange',openFromHash);
+openFromHash();
+
+/* live calculators */
+document.addEventListener('input',e=>{
+  const el=e.target.closest('[data-live]');
+  if(!el) return;
+  if(el.dataset.live==='dd') calc_dd();
+  if(el.dataset.live==='cc') calc_cc();
+});
+document.addEventListener('change',e=>{
+  const el=e.target.closest('select[data-live]');
+  if(!el) return;
+  if(el.dataset.live==='dd') calc_dd();
+  if(el.dataset.live==='cc') calc_cc();
+});
+
+function calc_dd(){
+  const n=parseFloat($('#dd-people').value)||0;
+  const mins=parseFloat($('#dd-mins').value)||0;
+  const cost=parseFloat($('#dd-cost').value)||0;
+  const chk=parseFloat($('#dd-check').value)||0;
+  const ro=$('#dd-readout');
+  if(!n||!mins||!cost){ ro.style.display='none'; return; }
+  ro.style.display='block';
+  const gross=n*mins/60*cost*4.33;
+  const keptMins=Math.max(0,mins-chk);
+  const net=n*keptMins/60*cost*4.33;
+  const hrs=n*keptMins/60*4.33;
+  $('#dd-big').textContent=money(gross)+'/mo';
+  $('#dd-cap').innerHTML='Drafting time saved is worth <b>'+money(gross)+' a month</b> before checking. After <b>'+chk+' minutes</b> of checking per person each week, you keep <b>'+money(net)+' a month</b>, about <b>'+Math.round(hrs)+' hours</b> across the team. If the kept figure is thin, change the task, not the tool. Pick a message people write every day, keep one human edit on anything with a price or a date, and rerun this with real timings after two weeks.';
+}
+
+function calc_cc(){
+  const seats=parseFloat($('#cc-seats').value)||0;
+  const lim=parseFloat($('#cc-lim').value)||0;
+  const price=parseFloat($('#cc-price').value)||0;
+  const sp=parseFloat($('#cc-seatp').value)||0;
+  const ro=$('#cc-readout');
+  if(!seats||!lim||!price){ ro.style.display='none'; return; }
+  ro.style.display='block';
+  const usage=seats*lim*price;
+  const seatCost=seats*sp;
+  const total=usage+seatCost;
+  const pct=seatCost>0?Math.round(usage/seatCost*100):0;
+  const half=usage/2;
+  $('#cc-big').textContent=money(total)+'/mo';
+  $('#cc-cap').innerHTML='Your seats cost <b>'+money(seatCost)+' a month</b>. The credit ceiling adds up to <b>'+money(usage)+' a month</b>'+(pct?', which is <b>'+pct+'% on top of the seats</b>':'')+', so the worst-case bill is <b>'+money(total)+'</b>. You pay only for credits used, but a limit you never set is a limit nobody chose. Set the company limit near <b>'+money(half)+'</b> to start, add an alert at half of it, and raise it only for a named job.';
+}
+
+/* generators */
+function build(kind){
+  const v=id=>($('#'+id).value||'').trim();
+  if(kind==='ar'){
+const co=v('ar-co')||'[Company]';
+const appr=v('ar-appr')||'[name]';
+const days=v('ar-days')||'30';
+const raw=($('#ar-tools').value||'').split(/\n|,/).map(s=>s.trim()).filter(Boolean);
+const items=raw.length?raw:['[AI tool and the account it connects to]'];
+let rows='';
+items.forEach(s=>{ rows+='  - '+s+'\n    READS: [accounts, folders]   CAN SEND OR POST: [yes/no]   APPROVER: '+appr+'\n'; });
+const out=
+'AI AGENT ACCESS RULE · '+co+'\n\n'+
+'Why this exists: an AI agent that reads text from outsiders, can reach private data and can send things out can be steered by instructions hidden in an incoming message. This rule keeps at least one of those three missing.\n\n'+
+'1. EVERY AI TOOL THAT CONNECTS TO OUR ACCOUNTS\n'+rows+'\n'+
+'2. NO AGENT READS THE SHARED INBOX. Agents work from a separate mailbox or folder holding only the documents the job needs.\n\n'+
+'3. NOTHING LEAVES WITHOUT A PERSON. Any email, post, payment, file share or deletion an agent proposes is approved first by '+appr+'.\n\n'+
+'4. ONE AGENT, ONE JOB. No agent gets email, files and the customer system together. Ask first: what is the smallest access that still does the job?\n\n'+
+'5. PERSONAL ACCOUNTS STAY OUT. Staff do not link personal AI accounts to company mail, files or customer data.\n\n'+
+'6. IF IT BEHAVES STRANGELY. Disconnect the tool, tell '+appr+' the same day, and change the password on the connected account.\n\n'+
+'Review: every '+days+' days, or when a tool adds a new connector. Owner: '+appr+'. Date: [date].\n\n'+
+'NOTES TO YOURSELF, DELETE BEFORE SHARING\n'+
+'- This lowers the risk; it does not remove it. OpenAI itself describes this class of attack as unlikely to ever be fully solved.\n'+
+'- Check each vendor admin page for approve-before-send. Not every tool offers it.\n'+
+'- Have your lawyer or IT contractor read this if you hold regulated customer data.';
+    show('ar-out','ar-copy',out); return;
+  }
+  if(kind==='vt'){
+const vend=v('vt-vendor')||'[Vendor]';
+const prod=v('vt-product')||'[Product]';
+const price=v('vt-price')||'[price]';
+const who=v('vt-who')||'[Your name]';
+const claim=($('#vt-claim').value||'').trim()||'[the result they promised]';
+const out=
+'Subject: Written answers before we sign for '+prod+'\n\n'+
+'Hello '+vend+' team,\n\n'+
+'We are considering '+prod+' at '+price+'. Your team told us: '+claim+'\n\n'+
+'Before we sign, please answer in writing:\n\n'+
+'1. RESULT. Is that result written into the contract? If yes, point us to the clause. If no, please say plainly that it is an estimate and give the basis for it.\n\n'+
+'2. CUSTOMERS. Name two customers with [number] employees in [industry] we can call this week. What did the tool do for them in the first 30 days?\n\n'+
+'3. COST. What do we pay each month after any trial or promotion? List every usage fee, overage, setup fee and per-seat charge.\n\n'+
+'4. REFUND. What is the refund or cancellation term, when does it apply, and how long does a refund take?\n\n'+
+'5. DATA AND LOGINS. If we cancel, what happens to our data, our customer records and the accounts we connected? How do we get them back?\n\n'+
+'6. TERM. Can we start on a one-month paid term? If not, why not?\n\n'+
+'We will decide after your written reply. Thank you.\n\n'+who+'\n[Company] · [phone]\n\n'+
+'NOTES TO YOURSELF, DELETE BEFORE SENDING\n'+
+'- A seller who answers question 1 with it depends has told you the claim is not a promise.\n'+
+'- Do not pay a large fee before you have called a reference yourself.\n'+
+'- Keep the reply. If the vendor later disputes what was said, this thread is your record.';
+    show('vt-out','vt-copy',out); return;
+  }
+  if(kind==='mb'){
+const co=v('mb-co')||'[Company]';
+const typ=v('mb-type')||'[type of business]';
+const over=v('mb-over')||'14';
+const quiet=v('mb-quiet')||'60';
+const tools=v('mb-tools')||'[Gmail and your accounting tool]';
+const out=
+'MONDAY BRIEF SETUP · '+co+'\n\n'+
+'STEP 1. PASTE THIS INTO CLAUDE AFTER ADDING THE SMALL BUSINESS PLUGIN\n'+
+'Customize this plugin for '+co+', a '+typ+'. Every Monday, run /monday-brief and give me one page with these sections, in this order:\n'+
+'1. Invoices more than '+over+' days overdue: customer, amount, days late, and a drafted reminder for me to approve.\n'+
+'2. Quotes sent more than 7 days ago with no reply, and a drafted follow-up for each.\n'+
+'3. Customers I have not heard from in '+quiet+' days.\n'+
+'4. Anything in my inbox that needs me this week, ranked by money at stake.\n'+
+'5. One number I should check by hand in '+tools+'.\n\n'+
+'STEP 2. STANDING RULES\n'+
+'- Read only from: '+tools+'.\n'+
+'- Draft and stage everything. Do not send, post, pay or change a price without my approval.\n'+
+'- If a number cannot be found, say so. Do not estimate.\n'+
+'- Keep the brief to one page.\n\n'+
+'STEP 3. THE WEEKLY CHECK (5 MINUTES)\n'+
+'Pick one figure from the brief and confirm it in the source tool. Write down whether it matched. Review date: [date].\n\n'+
+'NOTES TO YOURSELF, DELETE BEFORE PASTING\n'+
+'- Connect only the tools the brief reads. Add more after a month of matching numbers.\n'+
+'- Your Claude plan must include the plugin. Check the eligible plans in the Anthropic tutorial.\n'+
+'- Decide what in your inbox is confidential before you connect it.';
+    show('mb-out','mb-copy',out); return;
+  }
+}
+function show(outId,copyId,text){
+  const o=document.getElementById(outId); o.textContent=text; o.classList.add('show');
+  const c=document.getElementById(copyId); if(c) c.style.display='';
+}
+
+/* newsletter: the reminder row under the contents and the form in the close section */
+document.querySelectorAll('form.signup').forEach(form=>{
+  form.addEventListener('submit',e=>{
+    e.preventDefault();
+    const email=form.querySelector('input[type=email]').value.trim();
+    if(!email) return;
+    const btn=form.querySelector('button'); if(btn){btn.disabled=true;btn.textContent='Adding you…';}
+    fetch(NEWSLETTER_ENDPOINT,{
+      method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body:JSON.stringify({email:email,source:'Briefing No. 017',placement:form.getAttribute('data-src')||''})
+    }).catch(()=>{}).finally(()=>{
+      form.innerHTML='<p class="signup-done">On the list. No. 018 comes your way next week.</p>';
+    });
+  });
+});
+</script>
+</body>
+</html>
