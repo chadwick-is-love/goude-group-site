@@ -153,18 +153,21 @@ jobs:
           # Explicit paths only. "git add -A" would sweep node_modules from the
           # Playwright install into a repo that clean-syncs to the live web root.
           git add briefing index.html
-          git commit -m "Briefing No. 00${ISSUE}: ${SUMMARY}"
+          git commit -m "Briefing No. $(printf '%03d' "$ISSUE"): ${SUMMARY}"
           git push
           echo "issue=$ISSUE" >> "$GITHUB_OUTPUT"
 
       - name: Confirm it went live
         if: steps.clock.outputs.skip != 'true' && inputs.dry_run != true
         run: |
-          ISSUE="${{ steps.publish.outputs.issue }}"
+          # BRIEFING_LIVE_CHECK_2026-11-29: the page prints the number padded to
+          # three digits ("No. 019"); matching "No. 00${ISSUE}" never hit, so this
+          # step warned every week and could not catch a real sync failure.
+          ISSUE=$(printf '%03d' "${{ steps.publish.outputs.issue }}")
           for i in 1 2 3 4 5 6; do
             sleep 30
-            if curl -s "https://goudegroup.com/briefing/?cb=$(date +%s)" | grep -q "No. 00${ISSUE}"; then
-              echo "No. 00${ISSUE} is live."
+            if curl -s "https://goudegroup.com/briefing/?cb=$(date +%s)" | grep -q "No. ${ISSUE}"; then
+              echo "No. ${ISSUE} is live."
               exit 0
             fi
             echo "attempt $i: Hostinger has not synced yet"
