@@ -17,6 +17,10 @@ on:
         description: 'Build and run the gates, but do not publish'
         type: boolean
         default: false
+      wait_for_monday:
+        description: 'Started on Sunday: wait until 12:01 AM Monday New York time, then publish'
+        type: boolean
+        default: false
 
 concurrency:
   group: briefing
@@ -30,8 +34,34 @@ permissions:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    # A wait_for_monday start can sit up to 5 hours before the build begins.
+    timeout-minutes: ${{ inputs.wait_for_monday && 360 || 60 }}
     steps:
+      # BRIEFING_WAIT_FOR_MONDAY_2026-11-29: GitHub's Monday cron starts hours
+      # late and the Hostinger backstop has not fired since early November. A
+      # dispatch on Sunday evening with wait_for_monday sleeps here until
+      # 00:01 Monday New York time, then runs as a Monday start, so the issue
+      # is dated Monday and lands just after midnight. It comes before
+      # checkout so the guard below reads the site as it is after the wait.
+      - name: Wait for Monday in New York
+        if: inputs.wait_for_monday == true
+        run: |
+          DOW=$(TZ=America/New_York date '+%u')
+          if [ "$DOW" != "7" ]; then
+            echo "Not Sunday in New York; no wait."
+            exit 0
+          fi
+          TARGET=$(TZ=America/New_York date -d 'tomorrow 00:01' '+%s')
+          NOW=$(date '+%s')
+          WAIT=$((TARGET - NOW))
+          if [ "$WAIT" -gt 18000 ]; then
+            echo "::error::More than 5 hours to Monday. Start this after 7:01 PM Sunday New York time."
+            exit 1
+          fi
+          echo "Sleeping ${WAIT}s until $(TZ=America/New_York date -d "@$TARGET")."
+          sleep "$WAIT"
+          echo "New York time now: $(TZ=America/New_York date)"
+
       # BRIEFING_LATE_START_2026-10-15 (Kemmet's audit): GitHub starts the
       # Monday cron 5 to 8 hours late on this repo, and the old guard only
       # accepted 00:xx, so every run since at least 09-07 skipped and still
